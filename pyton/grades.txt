@@ -1,0 +1,3 @@
+Tuba	{'Quiz1': 75, 'Quiz2': 80, 'Assignment': 100, 'Average': 86.5}
+İrem	{'Quiz1': 90, 'Quiz2': 85, 'Assignment': 95, 'Average': 90.5}
+Şeyma	{'Quiz1': 86, 'Quiz2': 98, 'Assignment': 96, 'Average': 93.60000000000001}

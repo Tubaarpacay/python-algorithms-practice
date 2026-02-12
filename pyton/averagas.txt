@@ -1,0 +1,3 @@
+Name:Ali	Average:20.575
+Name:Veli	Average:33.4
+Name:Ayse	Average:44.15
